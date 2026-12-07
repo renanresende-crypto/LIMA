@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"> Portfólio Web </div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="sobre">
+            <div class="profile">
+                <img src="assets/image0.jpeg" alt="Foto de perfil" class="foto">
+                <h2> Olá, eu sou Renan sou aluno do SESI/SENAI do curso de Desenvolvimento de Sistemas</h2>
+                <p>Desenvolvedor em formação focado em criar soluções web inovadoras.</p>
+            </div>
+        </section>
+
+        <section id="habilidades" class="habilidades">
+            <h2>Minhas Habilidades</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Flex-box e Grid</li>
+                <li>Formulários e Tabelas</li>
+                <li>Efeitos Visuais e Pseudo-classes</li>
+            </ul>
+        </section>
+
+        <section id="projetos" class="projetos">
+            <h2>Meus Projetos</h2>
+            <table class="projetos-table">
+                <thead>
+                    <tr>
+                        <th>Projeto</th>
+                        <th>Descrição</th>
+                        <th>Link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Projeto 1</td>
+                        <td>Estrutura básica e HTML semântico</td>
+                        <td><a href="https://github.com/renanresende-crypto/LIMA/tree/main/AULA2-HTML_SEMANTICO" target="_blank">Ver projeto</a></td>
+                    </tr>
+                    <tr>
+                        <td>Projeto 2</td>
+                        <td>Cores, Imagens, Listas, Tabelas e Formulários</td>
+                        <td><a href="https://github.com/renanresende-crypto/LIMA/tree/main/AULA3-cores-imagens-links" target="_blank">Ver projeto</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Projeto 3</td>
+                        <td>Pseudo-classes e Efeitos em Elementos</td>
+                        <td><a href="https://github.com/renanresende-crypto/LIMA/tree/main/AULA7-%20Pseudo-classes%20e%20Efeitos%20em%20Elementos" target="_blank">Ver projeto</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contato" class="contato">
+            <h2>Contato</h2>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Renan. Todos os direitos reservados.</p>
+</body>
+</html>
